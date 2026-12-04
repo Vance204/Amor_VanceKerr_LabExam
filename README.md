@@ -1,6 +1,6 @@
 # SNAP Login and Registration System
 
-A simple web-based login and registration system developed for the laboratory examination. The user interface is inspired by Snapchat and designed using Figma.
+A simple web-based login and registration system. The user interface is inspired by Snapchat and designed using Figma.
 
 # Technologies Used
 
