@@ -4,10 +4,10 @@ A simple web-based login and registration system developed for the laboratory ex
 
 # Technologies Used
 
-HTML
-CSS
-PHP
-MySQL
+-HTML
+-CSS
+-PHP
+-MySQL
 
 # Figma Design
 
